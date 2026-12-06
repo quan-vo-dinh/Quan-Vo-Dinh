@@ -6,7 +6,7 @@
 #### *[vodinhquan.work](https://vodinhquan.work)* - *[github work](https://github.com/isoft-quan)*
 
 
-> *“Hey, it's **bin** — just **refactoring life** again!”*
+> *“Hey, it's **Bin** — just **refactoring life** again!”*
 
 
 <!--
